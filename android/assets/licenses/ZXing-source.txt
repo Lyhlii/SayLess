@@ -1,0 +1,11 @@
+ZXing Core 3.5.3 (com.google.zxing:core:3.5.3)
+Copyright ZXing authors. Apache License 2.0 and third-party notices are in ZXing-LICENSE.txt.
+
+Upstream
+https://github.com/zxing/zxing/tree/zxing-3.5.3
+https://raw.githubusercontent.com/zxing/zxing/zxing-3.5.3/LICENSE
+
+Binary
+https://repo.maven.apache.org/maven2/com/google/zxing/core/3.5.3/core-3.5.3.jar
+SHA-256  8d8064c1636fdaef7189dd9055c7d59950a8940a12f2293956446ec3c109fd82
+SHA-1    ca1349214a356cd7958651b2d5a0e1f3811a9c4b

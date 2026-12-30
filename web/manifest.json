@@ -1,0 +1,18 @@
+{
+  "name": "回家 Homebound",
+  "short_name": "回家",
+  "description": "给你家里的 AI，一个随时能找到的门",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#14131a",
+  "theme_color": "#14131a",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

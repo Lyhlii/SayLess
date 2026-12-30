@@ -31,3 +31,11 @@ node_modules/
 .vscode/
 .DS_Store
 Thumbs.db
+
+# Runtime data extracted from the verified original APK
+/android/assets/demo/
+/android/assets/models/
+/android/lib/
+/checks/testlibs/
+/checks/qa_classes/
+/checks/previews/
